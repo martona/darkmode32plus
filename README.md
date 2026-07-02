@@ -113,7 +113,7 @@ https://github.com/martona/WM_UMBRA.git main`) to pick up later releases:
     {
       "kind": "git",
       "repository": "https://github.com/martona/WM_UMBRA",
-      "baseline": "206822a27974256728404cf612ebc8ac72d1f9e5",
+      "baseline": "9e11a0e9915bb31b67f8a3e3d71e87f0d8862ee7",
       "packages": [ "umbra" ]
     }
   ]
