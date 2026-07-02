@@ -39,6 +39,16 @@
   </PropertyGroup>
 
   <Import Project="$(VCTargetsPath)/Microsoft.Cpp.Default.props" />
+
+  <!-- Track the host VS's default toolset (v143 on VS2022, v145 on VS18, ...) so CI
+       images can move to newer Visual Studio versions without breaking on MSB8020.
+       This must be set here, between the two Microsoft.Cpp imports: DefaultPlatformToolset
+       is only defined by Microsoft.Cpp.Default.props, which also pre-sets an unset
+       PlatformToolset to the legacy v100 - hence the unconditional overwrite. -->
+  <PropertyGroup Label="Configuration">
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+  </PropertyGroup>
+
   <Import Project="$(VCTargetsPath)/Microsoft.Cpp.props" />
   <Import Project="./umbra.Cpp.props" />
 
