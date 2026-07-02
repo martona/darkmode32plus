@@ -2277,7 +2277,7 @@ namespace umbra
 			case WM_DPICHANGED_AFTERPARENT:
 			{
 				themeData.closeTheme();
-				return 0;
+				break;
 			}
 
 			case WM_THEMECHANGED:
@@ -2555,7 +2555,7 @@ namespace umbra
 			case WM_DPICHANGED_AFTERPARENT:
 			{
 				themeData.closeTheme();
-				return 0;
+				break;
 			}
 
 			case WM_THEMECHANGED:
@@ -2983,7 +2983,7 @@ namespace umbra
 			case WM_DPICHANGED_AFTERPARENT:
 			{
 				pUpDownData->updateRect(hWnd);
-				return 0;
+				break;
 			}
 
 			case WM_MOUSEMOVE:
@@ -3552,7 +3552,7 @@ namespace umbra
 			case WM_DPICHANGED_AFTERPARENT:
 			{
 				umbra::redrawWindowFrame(hWnd);
-				return 0;
+				break;
 			}
 
 			case WM_MOUSEMOVE:
@@ -3974,7 +3974,7 @@ namespace umbra
 			case WM_DPICHANGED_AFTERPARENT:
 			{
 				themeData.closeTheme();
-				return 0;
+				break;
 			}
 
 			case WM_THEMECHANGED:
@@ -4620,7 +4620,7 @@ namespace umbra
 			case WM_DPICHANGED_AFTERPARENT:
 			{
 				themeData.closeTheme();
-				return 0;
+				break;
 			}
 
 			case WM_THEMECHANGED:
@@ -4949,10 +4949,6 @@ namespace umbra
 					pStatusBarData->_fontData.setFont(::CreateFontIndirect(&lf));
 				}
 
-				if (uMsg != WM_THEMECHANGED)
-				{
-					return 0;
-				}
 				break;
 			}
 
@@ -5142,7 +5138,7 @@ namespace umbra
 			case WM_DPICHANGED_AFTERPARENT:
 			{
 				themeData.closeTheme();
-				return 0;
+				break;
 			}
 
 			case WM_THEMECHANGED:
